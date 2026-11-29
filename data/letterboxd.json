@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1606796396",
+      "type": "review",
+      "title": "Vampire's Kiss, 1988 - ★★½",
+      "film_title": "Vampire's Kiss",
+      "film_year": 1988,
+      "tmdb_movie_id": 7091,
+      "member_rating": 2.5,
+      "member_like": false,
+      "rewatch": false,
+      "watched_date": "2026-11-28",
+      "pub_date": "2026-11-29T08:37:11+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/vampires-kiss/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/1/1/8/48118-vampire-s-kiss-0-600-0-900-crop.jpg?v=3153175250",
+      "review_html": "<p>now that is the American Psycho before American Psycho -- one of Cage&#039;s best performances (5/5) in an otherwise weak film, story-wise</p>",
+      "review_text": "now that is the American Psycho before American Psycho -- one of Cage's best performances (5/5) in an otherwise weak film, story-wise",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-11-29T13:18:19+00:00",
+      "updated_at": "2026-11-29T13:18:19+00:00"
+    },
+    {
       "guid": "letterboxd-review-1601491318",
       "type": "review",
       "title": "La Bola Negra, 2026 - ★★★★",
@@ -10715,13 +10736,211 @@
   ],
   "lists": [
     {
+      "guid": "letterboxd-list-90082132",
+      "title": "Top 1970s",
+      "link": "https://letterboxd.com/bugfreedisco/list/top-1970s/",
+      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/taxi-driver/\">Taxi Driver</a> </li> <li> <a href=\"https://letterboxd.com/film/the-godfather/\">The Godfather</a> </li> <li> <a href=\"https://letterboxd.com/film/apocalypse-now/\">Apocalypse Now</a> </li> <li> <a href=\"https://letterboxd.com/film/assault-on-precinct-13/\">Assault on Precinct 13</a> </li> <li> <a href=\"https://letterboxd.com/film/mikey-and-nicky/\">Mikey and Nicky</a> </li> <li> <a href=\"https://letterboxd.com/film/a-woman-under-the-influence/\">A Woman Under the Influence</a> </li> <li> <a href=\"https://letterboxd.com/film/chinatown/\">Chinatown</a> </li> <li> <a href=\"https://letterboxd.com/film/dirty-harry/\">Dirty Harry</a> </li> <li> <a href=\"https://letterboxd.com/film/barry-lyndon/\">Barry Lyndon</a> </li> <li> <a href=\"https://letterboxd.com/film/the-killing-of-a-chinese-bookie/\">The Killing of a Chinese Bookie</a> </li> </ol> <p>...plus 8 more. <a href=\"https://letterboxd.com/bugfreedisco/list/top-1970s/\">View the full list on Letterboxd</a>.</p>",
+      "pub_date": "2026-11-29T23:13:16+13:00",
+      "first_seen_at": "2026-11-29T13:18:19+00:00",
+      "updated_at": "2026-11-29T13:18:19+00:00",
+      "films": [
+        {
+          "position": 1,
+          "title": "Taxi Driver",
+          "url": "https://letterboxd.com/film/taxi-driver/"
+        },
+        {
+          "position": 2,
+          "title": "The Godfather",
+          "url": "https://letterboxd.com/film/the-godfather/"
+        },
+        {
+          "position": 3,
+          "title": "Apocalypse Now",
+          "url": "https://letterboxd.com/film/apocalypse-now/"
+        },
+        {
+          "position": 4,
+          "title": "Assault on Precinct 13",
+          "url": "https://letterboxd.com/film/assault-on-precinct-13/"
+        },
+        {
+          "position": 5,
+          "title": "Mikey and Nicky",
+          "url": "https://letterboxd.com/film/mikey-and-nicky/"
+        },
+        {
+          "position": 6,
+          "title": "A Woman Under the Influence",
+          "url": "https://letterboxd.com/film/a-woman-under-the-influence/"
+        },
+        {
+          "position": 7,
+          "title": "Chinatown",
+          "url": "https://letterboxd.com/film/chinatown/"
+        },
+        {
+          "position": 8,
+          "title": "Dirty Harry",
+          "url": "https://letterboxd.com/film/dirty-harry/"
+        },
+        {
+          "position": 9,
+          "title": "Barry Lyndon",
+          "url": "https://letterboxd.com/film/barry-lyndon/"
+        },
+        {
+          "position": 10,
+          "title": "The Killing of a Chinese Bookie",
+          "url": "https://letterboxd.com/film/the-killing-of-a-chinese-bookie/"
+        },
+        {
+          "position": 11,
+          "title": "View the full list on Letterboxd",
+          "url": "https://letterboxd.com/bugfreedisco/list/top-1970s/"
+        }
+      ]
+    },
+    {
+      "guid": "letterboxd-list-90082043",
+      "title": "Top 1980s",
+      "link": "https://letterboxd.com/bugfreedisco/list/top-1980s/",
+      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/cinema-paradiso/\">Cinema Paradiso</a> </li> <li> <a href=\"https://letterboxd.com/film/field-of-dreams/\">Field of Dreams</a> </li> <li> <a href=\"https://letterboxd.com/film/stand-by-me/\">Stand by Me</a> </li> <li> <a href=\"https://letterboxd.com/film/the-vanishing/\">The Vanishing</a> </li> <li> <a href=\"https://letterboxd.com/film/the-princess-bride/\">The Princess Bride</a> </li> <li> <a href=\"https://letterboxd.com/film/paris-texas/\">Paris, Texas</a> </li> <li> <a href=\"https://letterboxd.com/film/dead-poets-society/\">Dead Poets Society</a> </li> <li> <a href=\"https://letterboxd.com/film/back-to-the-future/\">Back to the Future</a> </li> <li> <a href=\"https://letterboxd.com/film/top-gun/\">Top Gun</a> </li> <li> <a href=\"https://letterboxd.com/film/the-thing/\">The Thing</a> </li> </ol> <p>...plus 12 more. <a href=\"https://letterboxd.com/bugfreedisco/list/top-1980s/\">View the full list on Letterboxd</a>.</p>",
+      "pub_date": "2026-11-29T23:08:09+13:00",
+      "first_seen_at": "2026-11-29T13:18:19+00:00",
+      "updated_at": "2026-11-29T13:18:19+00:00",
+      "films": [
+        {
+          "position": 1,
+          "title": "Cinema Paradiso",
+          "url": "https://letterboxd.com/film/cinema-paradiso/"
+        },
+        {
+          "position": 2,
+          "title": "Field of Dreams",
+          "url": "https://letterboxd.com/film/field-of-dreams/"
+        },
+        {
+          "position": 3,
+          "title": "Stand by Me",
+          "url": "https://letterboxd.com/film/stand-by-me/"
+        },
+        {
+          "position": 4,
+          "title": "The Vanishing",
+          "url": "https://letterboxd.com/film/the-vanishing/"
+        },
+        {
+          "position": 5,
+          "title": "The Princess Bride",
+          "url": "https://letterboxd.com/film/the-princess-bride/"
+        },
+        {
+          "position": 6,
+          "title": "Paris, Texas",
+          "url": "https://letterboxd.com/film/paris-texas/"
+        },
+        {
+          "position": 7,
+          "title": "Dead Poets Society",
+          "url": "https://letterboxd.com/film/dead-poets-society/"
+        },
+        {
+          "position": 8,
+          "title": "Back to the Future",
+          "url": "https://letterboxd.com/film/back-to-the-future/"
+        },
+        {
+          "position": 9,
+          "title": "Top Gun",
+          "url": "https://letterboxd.com/film/top-gun/"
+        },
+        {
+          "position": 10,
+          "title": "The Thing",
+          "url": "https://letterboxd.com/film/the-thing/"
+        },
+        {
+          "position": 11,
+          "title": "View the full list on Letterboxd",
+          "url": "https://letterboxd.com/bugfreedisco/list/top-1980s/"
+        }
+      ]
+    },
+    {
+      "guid": "letterboxd-list-90081933",
+      "title": "Top 1990s",
+      "link": "https://letterboxd.com/bugfreedisco/list/top-1990s/",
+      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/pulp-fiction/\">Pulp Fiction</a> </li> <li> <a href=\"https://letterboxd.com/film/the-daytrippers/\">The Daytrippers</a> </li> <li> <a href=\"https://letterboxd.com/film/before-sunrise/\">Before Sunrise</a> </li> <li> <a href=\"https://letterboxd.com/film/leaving-las-vegas/\">Leaving Las Vegas</a> </li> <li> <a href=\"https://letterboxd.com/film/goodfellas/\">GoodFellas</a> </li> <li> <a href=\"https://letterboxd.com/film/wild-at-heart/\">Wild at Heart</a> </li> <li> <a href=\"https://letterboxd.com/film/gattaca/\">Gattaca</a> </li> <li> <a href=\"https://letterboxd.com/film/jacobs-ladder/\">Jacob&#039;s Ladder</a> </li> <li> <a href=\"https://letterboxd.com/film/thelma-louise/\">Thelma &amp; Louise</a> </li> <li> <a href=\"https://letterboxd.com/film/eyes-wide-shut/\">Eyes Wide Shut</a> </li> </ol> <p>...plus 15 more. <a href=\"https://letterboxd.com/bugfreedisco/list/top-1990s/\">View the full list on Letterboxd</a>.</p>",
+      "pub_date": "2026-11-29T23:01:26+13:00",
+      "first_seen_at": "2026-11-29T13:18:19+00:00",
+      "updated_at": "2026-11-29T13:18:19+00:00",
+      "films": [
+        {
+          "position": 1,
+          "title": "Pulp Fiction",
+          "url": "https://letterboxd.com/film/pulp-fiction/"
+        },
+        {
+          "position": 2,
+          "title": "The Daytrippers",
+          "url": "https://letterboxd.com/film/the-daytrippers/"
+        },
+        {
+          "position": 3,
+          "title": "Before Sunrise",
+          "url": "https://letterboxd.com/film/before-sunrise/"
+        },
+        {
+          "position": 4,
+          "title": "Leaving Las Vegas",
+          "url": "https://letterboxd.com/film/leaving-las-vegas/"
+        },
+        {
+          "position": 5,
+          "title": "GoodFellas",
+          "url": "https://letterboxd.com/film/goodfellas/"
+        },
+        {
+          "position": 6,
+          "title": "Wild at Heart",
+          "url": "https://letterboxd.com/film/wild-at-heart/"
+        },
+        {
+          "position": 7,
+          "title": "Gattaca",
+          "url": "https://letterboxd.com/film/gattaca/"
+        },
+        {
+          "position": 8,
+          "title": "Jacob's Ladder",
+          "url": "https://letterboxd.com/film/jacobs-ladder/"
+        },
+        {
+          "position": 9,
+          "title": "Thelma & Louise",
+          "url": "https://letterboxd.com/film/thelma-louise/"
+        },
+        {
+          "position": 10,
+          "title": "Eyes Wide Shut",
+          "url": "https://letterboxd.com/film/eyes-wide-shut/"
+        },
+        {
+          "position": 11,
+          "title": "View the full list on Letterboxd",
+          "url": "https://letterboxd.com/bugfreedisco/list/top-1990s/"
+        }
+      ]
+    },
+    {
       "guid": "letterboxd-list-90034326",
       "title": "December Movies",
       "link": "https://letterboxd.com/bugfreedisco/list/december-movies/",
-      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/love-actually/\">Love Actually</a> </li> <li> <a href=\"https://letterboxd.com/film/the-family-man/\">The Family Man</a> </li> <li> <a href=\"https://letterboxd.com/film/home-alone/\">Home Alone</a> </li> <li> <a href=\"https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/\">Harry Potter and the Philosopher&#039;s Stone</a> </li> <li> <a href=\"https://letterboxd.com/film/die-hard/\">Die Hard</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holiday/\">The Holiday</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holdovers/\">The Holdovers</a> </li> </ol>",
+      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/love-actually/\">Love Actually</a> </li> <li> <a href=\"https://letterboxd.com/film/the-family-man/\">The Family Man</a> </li> <li> <a href=\"https://letterboxd.com/film/home-alone/\">Home Alone</a> </li> <li> <a href=\"https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/\">Harry Potter and the Philosopher&#039;s Stone</a> </li> <li> <a href=\"https://letterboxd.com/film/eyes-wide-shut/\">Eyes Wide Shut</a> </li> <li> <a href=\"https://letterboxd.com/film/die-hard/\">Die Hard</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holiday/\">The Holiday</a> </li> <li> <a href=\"https://letterboxd.com/film/prisoners/\">Prisoners</a> </li> <li> <a href=\"https://letterboxd.com/film/american-psycho/\">American Psycho</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holdovers/\">The Holdovers</a> </li> </ol> <p>...plus 3 more. <a href=\"https://letterboxd.com/bugfreedisco/list/december-movies/\">View the full list on Letterboxd</a>.</p>",
       "pub_date": "2026-11-28T11:33:03+13:00",
       "first_seen_at": "2026-11-28T12:56:18+00:00",
-      "updated_at": "2026-11-28T12:56:18+00:00",
+      "updated_at": "2026-11-29T13:18:19+00:00",
       "films": [
         {
           "position": 1,
@@ -10745,18 +10964,38 @@
         },
         {
           "position": 5,
+          "title": "Eyes Wide Shut",
+          "url": "https://letterboxd.com/film/eyes-wide-shut/"
+        },
+        {
+          "position": 6,
           "title": "Die Hard",
           "url": "https://letterboxd.com/film/die-hard/"
         },
         {
-          "position": 6,
+          "position": 7,
           "title": "The Holiday",
           "url": "https://letterboxd.com/film/the-holiday/"
         },
         {
-          "position": 7,
+          "position": 8,
+          "title": "Prisoners",
+          "url": "https://letterboxd.com/film/prisoners/"
+        },
+        {
+          "position": 9,
+          "title": "American Psycho",
+          "url": "https://letterboxd.com/film/american-psycho/"
+        },
+        {
+          "position": 10,
           "title": "The Holdovers",
           "url": "https://letterboxd.com/film/the-holdovers/"
+        },
+        {
+          "position": 11,
+          "title": "View the full list on Letterboxd",
+          "url": "https://letterboxd.com/bugfreedisco/list/december-movies/"
         }
       ]
     },
