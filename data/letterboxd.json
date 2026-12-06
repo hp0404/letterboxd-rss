@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-watch-1617152014",
+      "type": "watch",
+      "title": "The Silent Partner, 1978 - ★★★★½",
+      "film_title": "The Silent Partner",
+      "film_year": 1978,
+      "tmdb_movie_id": 25338,
+      "member_rating": 4.5,
+      "member_like": true,
+      "rewatch": false,
+      "watched_date": "2026-12-05",
+      "pub_date": "2026-12-06T12:01:31+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/the-silent-partner/",
+      "poster_url": "https://a.ltrbxd.com/resized/sm/upload/fj/oh/ez/on/silent%20p-0-600-0-900-crop.jpg?v=7fd2f37808",
+      "review_html": null,
+      "review_text": null,
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-06T13:23:13+00:00",
+      "updated_at": "2026-12-06T13:23:13+00:00"
+    },
+    {
       "guid": "letterboxd-review-1611702422",
       "type": "review",
       "title": "Ghost Dog: The Way of the Samurai, 1999 - ★★★★½",
@@ -11021,10 +11042,10 @@
       "guid": "letterboxd-list-90034326",
       "title": "December Movies",
       "link": "https://letterboxd.com/bugfreedisco/list/december-movies/",
-      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/love-actually/\">Love Actually</a> </li> <li> <a href=\"https://letterboxd.com/film/the-family-man/\">The Family Man</a> </li> <li> <a href=\"https://letterboxd.com/film/home-alone/\">Home Alone</a> </li> <li> <a href=\"https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/\">Harry Potter and the Philosopher&#039;s Stone</a> </li> <li> <a href=\"https://letterboxd.com/film/eyes-wide-shut/\">Eyes Wide Shut</a> </li> <li> <a href=\"https://letterboxd.com/film/die-hard/\">Die Hard</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holiday/\">The Holiday</a> </li> <li> <a href=\"https://letterboxd.com/film/prisoners/\">Prisoners</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holdovers/\">The Holdovers</a> </li> <li> <a href=\"https://letterboxd.com/film/about-time/\">About Time</a> </li> </ol> <p>...plus 3 more. <a href=\"https://letterboxd.com/bugfreedisco/list/december-movies/\">View the full list on Letterboxd</a>.</p>",
+      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/love-actually/\">Love Actually</a> </li> <li> <a href=\"https://letterboxd.com/film/the-family-man/\">The Family Man</a> </li> <li> <a href=\"https://letterboxd.com/film/home-alone/\">Home Alone</a> </li> <li> <a href=\"https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/\">Harry Potter and the Philosopher&#039;s Stone</a> </li> <li> <a href=\"https://letterboxd.com/film/eyes-wide-shut/\">Eyes Wide Shut</a> </li> <li> <a href=\"https://letterboxd.com/film/the-silent-partner/\">The Silent Partner</a> </li> <li> <a href=\"https://letterboxd.com/film/die-hard/\">Die Hard</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holiday/\">The Holiday</a> </li> <li> <a href=\"https://letterboxd.com/film/prisoners/\">Prisoners</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holdovers/\">The Holdovers</a> </li> </ol> <p>...plus 4 more. <a href=\"https://letterboxd.com/bugfreedisco/list/december-movies/\">View the full list on Letterboxd</a>.</p>",
       "pub_date": "2026-11-28T11:33:03+13:00",
       "first_seen_at": "2026-11-28T12:56:18+00:00",
-      "updated_at": "2026-12-01T22:33:02+00:00",
+      "updated_at": "2026-12-06T13:23:13+00:00",
       "films": [
         {
           "position": 1,
@@ -11053,28 +11074,28 @@
         },
         {
           "position": 6,
+          "title": "The Silent Partner",
+          "url": "https://letterboxd.com/film/the-silent-partner/"
+        },
+        {
+          "position": 7,
           "title": "Die Hard",
           "url": "https://letterboxd.com/film/die-hard/"
         },
         {
-          "position": 7,
+          "position": 8,
           "title": "The Holiday",
           "url": "https://letterboxd.com/film/the-holiday/"
         },
         {
-          "position": 8,
+          "position": 9,
           "title": "Prisoners",
           "url": "https://letterboxd.com/film/prisoners/"
         },
         {
-          "position": 9,
+          "position": 10,
           "title": "The Holdovers",
           "url": "https://letterboxd.com/film/the-holdovers/"
-        },
-        {
-          "position": 10,
-          "title": "About Time",
-          "url": "https://letterboxd.com/film/about-time/"
         },
         {
           "position": 11,
