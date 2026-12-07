@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1617152014",
+      "type": "review",
+      "title": "The Silent Partner, 1978 - ★★★★½",
+      "film_title": "The Silent Partner",
+      "film_year": 1978,
+      "tmdb_movie_id": 25338,
+      "member_rating": 4.5,
+      "member_like": true,
+      "rewatch": false,
+      "watched_date": "2026-12-05",
+      "pub_date": "2026-12-08T02:14:11+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/the-silent-partner/",
+      "poster_url": "https://a.ltrbxd.com/resized/sm/upload/fj/oh/ez/on/silent%20p-0-600-0-900-crop.jpg?v=7fd2f37808",
+      "review_html": "<p>I stumbled upon a film section in the library, so I&#039;ll post Leonard Maltin&#039;s review below. Slightly off-topic, but I find it crazy that the guy published a &quot;Movie and Video Guide&quot; in 1995 with more than 19k entries. He would be the boss of Letterboxd today (maybe he is).</p><p>His review:<br />Offbeat film about crafty bank teller Gould playing cat-and-mouse with psychotic robber Plummer. Well-directed, with fine eye for detail, but bursts of graphic violence are jarring. Nice score by Oscar Peterson.</p>",
+      "review_text": "I stumbled upon a film section in the library, so I'll post Leonard Maltin's review below. Slightly off-topic, but I find it crazy that the guy published a \"Movie and Video Guide\" in 1995 with more than 19k entries. He would be the boss of Letterboxd today (maybe he is).\n\nHis review:\nOffbeat film about crafty bank teller Gould playing cat-and-mouse with psychotic robber Plummer. Well-directed, with fine eye for detail, but bursts of graphic violence are jarring. Nice score by Oscar Peterson.",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-07T15:10:00+00:00",
+      "updated_at": "2026-12-07T15:10:00+00:00"
+    },
+    {
       "guid": "letterboxd-watch-1617152014",
       "type": "watch",
       "title": "The Silent Partner, 1978 - ★★★★½",
