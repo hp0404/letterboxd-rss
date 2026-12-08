@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1620129783",
+      "type": "review",
+      "title": "King of New York, 1990 - ★★★½",
+      "film_title": "King of New York",
+      "film_year": 1990,
+      "tmdb_movie_id": 9558,
+      "member_rating": 3.5,
+      "member_like": false,
+      "rewatch": false,
+      "watched_date": "2026-12-07",
+      "pub_date": "2026-12-08T08:15:31+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/king-of-new-york/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/0/4/2/47042-king-of-new-york-0-600-0-900-crop.jpg?v=ef72bff72d",
+      "review_html": "<p>Aesthetically, a very pleasing movie. I enjoyed most of the scenes, especially the colours. I loved Laurence Fishburne character, and the music was great (&quot;Am I black enough for ya?&quot;). </p><p>I also expected a cool story, but it turned out pretty average. Frank White invests in public healthcare and removes the bad guys pushing drugs, but it turns out there&#039;s nothing behind his &quot;developmental peace&quot; practices. No character development, nothing from Christopher Walken except for a superficial critique of the legal system (maybe that&#039;s why I&#039;m not a fan of his). </p><p>What ruins the story for me is the way cops are portrayed here - I wouldn&#039;t want copoganda, but I don&#039;t think you could&#039;ve written cops worse than this, and I don&#039;t think I saw a worse cast than with the Irish cop. The last scene was supposed to be intense, but I couldn&#039;t care at all.</p>",
+      "review_text": "Aesthetically, a very pleasing movie. I enjoyed most of the scenes, especially the colours. I loved Laurence Fishburne character, and the music was great (\"Am I black enough for ya?\"). \n\nI also expected a cool story, but it turned out pretty average. Frank White invests in public healthcare and removes the bad guys pushing drugs, but it turns out there's nothing behind his \"developmental peace\" practices. No character development, nothing from Christopher Walken except for a superficial critique of the legal system (maybe that's why I'm not a fan of his). \n\nWhat ruins the story for me is the way cops are portrayed here - I wouldn't want copoganda, but I don't think you could've written cops worse than this, and I don't think I saw a worse cast than with the Irish cop. The last scene was supposed to be intense, but I couldn't care at all.",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-08T15:27:18+00:00",
+      "updated_at": "2026-12-08T15:27:18+00:00"
+    },
+    {
       "guid": "letterboxd-review-1617152014",
       "type": "review",
       "title": "The Silent Partner, 1978 - ★★★★½",
