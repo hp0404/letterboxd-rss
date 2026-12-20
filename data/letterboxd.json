@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1640343127",
+      "type": "review",
+      "title": "Flights in Dreams and in Reality, 1983 - ★★",
+      "film_title": "Flights in Dreams and in Reality",
+      "film_year": 1983,
+      "tmdb_movie_id": 83486,
+      "member_rating": 2.0,
+      "member_like": false,
+      "rewatch": false,
+      "watched_date": "2026-12-19",
+      "pub_date": "2026-12-20T12:07:49+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/flights-in-dreams-and-in-reality/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/9/9/1/4/69914-flights-in-dreams-and-in-reality-0-600-0-900-crop.jpg?v=ed1eb82693",
+      "review_html": "<p>Сірьожа максимально нікчемний персонаж. Кіно не сподобалося. Тут скоріше не про кризу середніх років, а про дурака кіно. В кінцівці при цьому потенціал є</p>",
+      "review_text": "Сірьожа максимально нікчемний персонаж. Кіно не сподобалося. Тут скоріше не про кризу середніх років, а про дурака кіно. В кінцівці при цьому потенціал є",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-20T10:04:49+00:00",
+      "updated_at": "2026-12-20T10:04:49+00:00"
+    },
+    {
       "guid": "letterboxd-review-1621604491",
       "type": "review",
       "title": "Evenings on a Farm Near Dykanka, 2001 - ½",
