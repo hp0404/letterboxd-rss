@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1643770800",
+      "type": "review",
+      "title": "Trading Places, 1983 - ★★★★",
+      "film_title": "Trading Places",
+      "film_year": 1983,
+      "tmdb_movie_id": 1621,
+      "member_rating": 4.0,
+      "member_like": false,
+      "rewatch": false,
+      "watched_date": "2026-12-20",
+      "pub_date": "2026-12-21T23:15:22+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/trading-places/",
+      "poster_url": "https://a.ltrbxd.com/resized/sm/upload/qa/o0/ac/wd/jaYll3wckw6HrvTq6s2Q0a4WTGV-0-600-0-900-crop.jpg?v=5eeb418746",
+      "review_html": "<p>Фільм автоматичне йде у мій список різдвяних. Згадав, як в дитинстві ОБОЖНЮВАВ фільми з Едді Мерфі. Чудова комедія со смислом, яка при цьому не ставиться до себе надто серйозно</p>",
+      "review_text": "Фільм автоматичне йде у мій список різдвяних. Згадав, як в дитинстві ОБОЖНЮВАВ фільми з Едді Мерфі. Чудова комедія со смислом, яка при цьому не ставиться до себе надто серйозно",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-21T11:44:32+00:00",
+      "updated_at": "2026-12-21T11:44:32+00:00"
+    },
+    {
       "guid": "letterboxd-review-1640343127",
       "type": "review",
       "title": "Flights in Dreams and in Reality, 1983 - ★★",
@@ -11126,10 +11147,10 @@
       "guid": "letterboxd-list-90034326",
       "title": "December Movies",
       "link": "https://letterboxd.com/bugfreedisco/list/december-movies/",
-      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/love-actually/\">Love Actually</a> </li> <li> <a href=\"https://letterboxd.com/film/the-family-man/\">The Family Man</a> </li> <li> <a href=\"https://letterboxd.com/film/home-alone/\">Home Alone</a> </li> <li> <a href=\"https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/\">Harry Potter and the Philosopher&#039;s Stone</a> </li> <li> <a href=\"https://letterboxd.com/film/eyes-wide-shut/\">Eyes Wide Shut</a> </li> <li> <a href=\"https://letterboxd.com/film/the-silent-partner/\">The Silent Partner</a> </li> <li> <a href=\"https://letterboxd.com/film/die-hard/\">Die Hard</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holiday/\">The Holiday</a> </li> <li> <a href=\"https://letterboxd.com/film/prisoners/\">Prisoners</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holdovers/\">The Holdovers</a> </li> </ol> <p>...plus 4 more. <a href=\"https://letterboxd.com/bugfreedisco/list/december-movies/\">View the full list on Letterboxd</a>.</p>",
+      "description_html": "<ol> <li> <a href=\"https://letterboxd.com/film/love-actually/\">Love Actually</a> </li> <li> <a href=\"https://letterboxd.com/film/the-family-man/\">The Family Man</a> </li> <li> <a href=\"https://letterboxd.com/film/home-alone/\">Home Alone</a> </li> <li> <a href=\"https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/\">Harry Potter and the Philosopher&#039;s Stone</a> </li> <li> <a href=\"https://letterboxd.com/film/eyes-wide-shut/\">Eyes Wide Shut</a> </li> <li> <a href=\"https://letterboxd.com/film/the-silent-partner/\">The Silent Partner</a> </li> <li> <a href=\"https://letterboxd.com/film/trading-places/\">Trading Places</a> </li> <li> <a href=\"https://letterboxd.com/film/die-hard/\">Die Hard</a> </li> <li> <a href=\"https://letterboxd.com/film/dumb-and-dumber/\">Dumb and Dumber</a> </li> <li> <a href=\"https://letterboxd.com/film/the-holiday/\">The Holiday</a> </li> </ol> <p>...plus 6 more. <a href=\"https://letterboxd.com/bugfreedisco/list/december-movies/\">View the full list on Letterboxd</a>.</p>",
       "pub_date": "2026-11-28T11:33:03+13:00",
       "first_seen_at": "2026-11-28T12:56:18+00:00",
-      "updated_at": "2026-12-06T13:23:13+00:00",
+      "updated_at": "2026-12-21T11:44:32+00:00",
       "films": [
         {
           "position": 1,
@@ -11163,23 +11184,23 @@
         },
         {
           "position": 7,
+          "title": "Trading Places",
+          "url": "https://letterboxd.com/film/trading-places/"
+        },
+        {
+          "position": 8,
           "title": "Die Hard",
           "url": "https://letterboxd.com/film/die-hard/"
         },
         {
-          "position": 8,
-          "title": "The Holiday",
-          "url": "https://letterboxd.com/film/the-holiday/"
-        },
-        {
           "position": 9,
-          "title": "Prisoners",
-          "url": "https://letterboxd.com/film/prisoners/"
+          "title": "Dumb and Dumber",
+          "url": "https://letterboxd.com/film/dumb-and-dumber/"
         },
         {
           "position": 10,
-          "title": "The Holdovers",
-          "url": "https://letterboxd.com/film/the-holdovers/"
+          "title": "The Holiday",
+          "url": "https://letterboxd.com/film/the-holiday/"
         },
         {
           "position": 11,
