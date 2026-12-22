@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1644901045",
+      "type": "review",
+      "title": "Mortal Thoughts, 1991 - ★★½",
+      "film_title": "Mortal Thoughts",
+      "film_year": 1991,
+      "tmdb_movie_id": 30815,
+      "member_rating": 2.5,
+      "member_like": false,
+      "rewatch": false,
+      "watched_date": "2026-12-21",
+      "pub_date": "2026-12-22T11:13:20+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/mortal-thoughts/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/1/7/2/0/31720-mortal-thoughts-0-600-0-900-crop.jpg?v=79c076eeaf",
+      "review_html": "<p>Female friendship, this time more pessimistic and depressing compared to Thelma &amp; Louise from the same year (and it feels a lot different). I liked Willis&#039; performance a lot, Demi Moore was great, the others were okay, but I expected more from Keitel&#039;s character. The OST was amazing.</p><p>Overall, the movie felt a bit too slow and at times boring. The ending was fine though. I wouldn&#039;t necessarily recommend it unless one wants a movie about domestic violence. But I could imagine it being a fun experience if you watch it alongside Thelma &amp; Louise and directly compare the two.</p>",
+      "review_text": "Female friendship, this time more pessimistic and depressing compared to Thelma & Louise from the same year (and it feels a lot different). I liked Willis' performance a lot, Demi Moore was great, the others were okay, but I expected more from Keitel's character. The OST was amazing.\n\nOverall, the movie felt a bit too slow and at times boring. The ending was fine though. I wouldn't necessarily recommend it unless one wants a movie about domestic violence. But I could imagine it being a fun experience if you watch it alongside Thelma & Louise and directly compare the two.",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-22T11:29:29+00:00",
+      "updated_at": "2026-12-22T11:29:29+00:00"
+    },
+    {
       "guid": "letterboxd-review-1643770800",
       "type": "review",
       "title": "Trading Places, 1983 - ★★★★",
