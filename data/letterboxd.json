@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1656863980",
+      "type": "review",
+      "title": "The Lord of the Rings: The Fellowship of the Ring, 2001 - ★★★★★",
+      "film_title": "The Lord of the Rings: The Fellowship of the Ring",
+      "film_year": 2001,
+      "tmdb_movie_id": 120,
+      "member_rating": 5.0,
+      "member_like": true,
+      "rewatch": true,
+      "watched_date": "2026-12-26",
+      "pub_date": "2026-12-27T10:42:05+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
+      "poster_url": "https://a.ltrbxd.com/resized/sm/upload/3t/vq/0u/m6/1tX9ZlgVvWjAQhMs1vAfsYpi7VK-0-600-0-900-crop.jpg?v=30bbb824e1",
+      "review_html": "<p>Геніальний фільм, знятий з повагою до першоджерела. Забути й подивитися як уперше не вийде, але це привілей -- показати цей фільм комусь уперше</p>",
+      "review_text": "Геніальний фільм, знятий з повагою до першоджерела. Забути й подивитися як уперше не вийде, але це привілей -- показати цей фільм комусь уперше",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-27T11:07:17+00:00",
+      "updated_at": "2026-12-27T11:07:17+00:00"
+    },
+    {
       "guid": "letterboxd-review-1653918344",
       "type": "review",
       "title": "Dune: Part Three, 2026 - ★★½",
