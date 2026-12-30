@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1665194477",
+      "type": "review",
+      "title": "The Further Mis-Adventures of Cliff Booth, 2026 - ★",
+      "film_title": "The Further Mis-Adventures of Cliff Booth",
+      "film_year": 2026,
+      "tmdb_movie_id": 1457866,
+      "member_rating": 1.0,
+      "member_like": false,
+      "rewatch": false,
+      "watched_date": "2026-12-28",
+      "pub_date": "2026-12-30T12:38:04+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/the-further-mis-adventures-of-cliff-booth/",
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0",
+      "review_html": "<p>ai slop</p>",
+      "review_text": "ai slop",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2026-12-30T11:49:35+00:00",
+      "updated_at": "2026-12-30T11:49:35+00:00"
+    },
+    {
       "guid": "letterboxd-review-1659808281",
       "type": "review",
       "title": "Juror #2, 2024 - ★★★½ (contains spoilers)",
