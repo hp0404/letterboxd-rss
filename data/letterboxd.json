@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1669496358",
+      "type": "review",
+      "title": "Harry Potter and the Chamber of Secrets, 2002 - ★★★★★",
+      "film_title": "Harry Potter and the Chamber of Secrets",
+      "film_year": 2002,
+      "tmdb_movie_id": 672,
+      "member_rating": 5.0,
+      "member_like": true,
+      "rewatch": true,
+      "watched_date": "2026-12-31",
+      "pub_date": "2027-01-01T06:59:09+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/harry-potter-and-the-chamber-of-secrets/",
+      "poster_url": "https://a.ltrbxd.com/resized/sm/upload/rj/yc/zl/ex/g8IQhqYYLERU0UxjVaySP46PFEZ-0-600-0-900-crop.jpg?v=d867145245",
+      "review_html": "<p>A hint for Paapa Essiedu: this is where they reveal Voldemort’s name. But you’d better watch all the movies while you’re at it</p>",
+      "review_text": "A hint for Paapa Essiedu: this is where they reveal Voldemort’s name. But you’d better watch all the movies while you’re at it",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2027-01-01T12:44:16+00:00",
+      "updated_at": "2027-01-01T12:44:16+00:00"
+    },
+    {
       "guid": "letterboxd-review-1665194477",
       "type": "review",
       "title": "The Further Mis-Adventures of Cliff Booth, 2026 - ★",
