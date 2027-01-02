@@ -3,6 +3,27 @@
   "feed_url": "https://letterboxd.com/bugfreedisco/rss/",
   "entries": [
     {
+      "guid": "letterboxd-review-1672333153",
+      "type": "review",
+      "title": "Harry Potter and the Prisoner of Azkaban, 2004 - ★★★★½",
+      "film_title": "Harry Potter and the Prisoner of Azkaban",
+      "film_year": 2004,
+      "tmdb_movie_id": 673,
+      "member_rating": 4.5,
+      "member_like": true,
+      "rewatch": true,
+      "watched_date": "2027-01-01",
+      "pub_date": "2027-01-02T10:32:22+13:00",
+      "link": "https://letterboxd.com/bugfreedisco/film/harry-potter-and-the-prisoner-of-azkaban/",
+      "poster_url": "https://a.ltrbxd.com/resized/sm/upload/a3/0q/kf/h8/jUFjMoLh8T2CWzHUSjKCojI5SHu-0-600-0-900-crop.jpg?v=6285ee260e",
+      "review_html": "<p>Якщо перші дві частини -- це фільми для дітей (геніально зняті), то ця третя частина -- це вже серйозне кіно. Я можу лише уявити, якими потужними були б наступні частини, якби їх усіх зняв Куарон (г е н і й).</p>",
+      "review_text": "Якщо перші дві частини -- це фільми для дітей (геніально зняті), то ця третя частина -- це вже серйозне кіно. Я можу лише уявити, якими потужними були б наступні частини, якби їх усіх зняв Куарон (г е н і й).",
+      "like_count": null,
+      "comment_count": null,
+      "first_seen_at": "2027-01-02T11:24:42+00:00",
+      "updated_at": "2027-01-02T11:24:42+00:00"
+    },
+    {
       "guid": "letterboxd-review-1669496358",
       "type": "review",
       "title": "Harry Potter and the Chamber of Secrets, 2002 - ★★★★★",
